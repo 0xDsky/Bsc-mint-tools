@@ -1,0 +1,1 @@
+{"bin":{"claim-check":"./claim-check/index.mjs","radar":"./radar/index.mjs"},"dependencies":{"ethers":"^6.13.0"},"description":"Read-only CLI tools for BSC free-mint hunters: NFT claim checker and new-mint radar.","license":"MIT","name":"bsc-mint-tools","type":"module","version":"0.1.0"}
